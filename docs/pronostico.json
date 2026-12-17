@@ -1,9 +1,9 @@
 {
-  "fecha_objetivo": "2026-12-15",
-  "dia_semana": "Martes",
-  "generado": "15-12-2026 08:22",
+  "fecha_objetivo": "2026-12-17",
+  "dia_semana": "Jueves",
+  "generado": "17-12-2026 09:36",
   "dias_historial_mismo_dia": 26,
-  "dias_historial_total": 157,
+  "dias_historial_total": 159,
   "productos": [
     {
       "producto": "Total piezas sugeridas",
@@ -13,37 +13,37 @@
     {
       "producto": "Total piezas sugeridas",
       "categoria": "FRÍAS / FRAPPÉS / SMOOTHIES",
-      "cantidad_sugerida": 16
+      "cantidad_sugerida": 17
     },
     {
       "producto": "Total piezas sugeridas",
       "categoria": "OTRAS BEBIDAS",
-      "cantidad_sugerida": 7
+      "cantidad_sugerida": 8
     },
     {
       "producto": "SANDWICH P",
       "categoria": "ALIMENTOS",
-      "cantidad_sugerida": 9
+      "cantidad_sugerida": 8
     },
     {
       "producto": "CHAPATA P",
       "categoria": "ALIMENTOS",
-      "cantidad_sugerida": 4
+      "cantidad_sugerida": 5
+    },
+    {
+      "producto": "CHAPATA CHILORIO",
+      "categoria": "ALIMENTOS",
+      "cantidad_sugerida": 2
+    },
+    {
+      "producto": "ENSALADA",
+      "categoria": "ALIMENTOS",
+      "cantidad_sugerida": 2
     },
     {
       "producto": "MOLLETES",
       "categoria": "ALIMENTOS",
       "cantidad_sugerida": 2
-    },
-    {
-      "producto": "CHAPATA CHILORIO",
-      "categoria": "ALIMENTOS",
-      "cantidad_sugerida": 1
-    },
-    {
-      "producto": "ENSALADA",
-      "categoria": "ALIMENTOS",
-      "cantidad_sugerida": 1
     },
     {
       "producto": "SINCRONIZADAS DE CHILORIO",
@@ -68,6 +68,11 @@
     {
       "producto": "ROL DE CANELA",
       "categoria": "POSTRES",
+      "cantidad_sugerida": 4
+    },
+    {
+      "producto": "ROL DE CANELA CAJETA Y NUEZ",
+      "categoria": "POSTRES",
       "cantidad_sugerida": 3
     },
     {
@@ -76,12 +81,7 @@
       "cantidad_sugerida": 2
     },
     {
-      "producto": "GALLETAS NEW YORK",
-      "categoria": "POSTRES",
-      "cantidad_sugerida": 2
-    },
-    {
-      "producto": "ROL DE CANELA CAJETA Y NUEZ",
+      "producto": "ROL DE CANELA MANZANA",
       "categoria": "POSTRES",
       "cantidad_sugerida": 2
     },
@@ -91,7 +91,12 @@
       "cantidad_sugerida": 1
     },
     {
-      "producto": "ROL DE CANELA MANZANA",
+      "producto": "GALLETAS NEW YORK",
+      "categoria": "POSTRES",
+      "cantidad_sugerida": 1
+    },
+    {
+      "producto": "CHILLI PARADISE",
       "categoria": "POSTRES",
       "cantidad_sugerida": 1
     },
@@ -103,10 +108,15 @@
     {
       "producto": "AGUA",
       "categoria": "REFRESCOS",
-      "cantidad_sugerida": 2
+      "cantidad_sugerida": 1
     },
     {
       "producto": "COCA COLA",
+      "categoria": "REFRESCOS",
+      "cantidad_sugerida": 1
+    },
+    {
+      "producto": "COCA ZERO",
       "categoria": "REFRESCOS",
       "cantidad_sugerida": 1
     }
