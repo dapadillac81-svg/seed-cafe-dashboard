@@ -156,7 +156,11 @@ def parse_cierre_txt(path: str) -> dict[str, pd.DataFrame]:
             try:
                 hora = pd.to_datetime(d.get("Hora", ""), format=ORDER_DATETIME_FORMAT)
             except ValueError:
-                hora = pd.NaT
+                # Algunos cierres (15-jun-2026) traen solo "HH:MM"; la fecha es la del archivo.
+                hora = pd.to_datetime(
+                    f"{fecha:%d-%m-%Y} {d.get('Hora', '')}:00",
+                    format=ORDER_DATETIME_FORMAT, errors="coerce",
+                )
             if monto is None or pd.isna(hora):
                 continue
             tipo = d.get("Tipo", "orden")
