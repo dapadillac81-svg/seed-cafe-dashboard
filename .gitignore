@@ -10,3 +10,6 @@ data/*.xlsx
 nightly_update.log
 data/.tg_offset
 data/.tg_ultimo_aviso
+# Cierres con detalle por orden: viven en el repo privado seed-cafe-manager
+data_txt/
+_privado/

@@ -103,8 +103,12 @@ El repositorio es **público**, así que el **dashboard agregado**
 (`docs/index.html` con los KPIs del día) queda visible en la URL de GitHub
 Pages, aunque el link no esté listado en ningún buscador.
 
-Para no exponer datos más sensibles, **los archivos `.xlsx` con el detalle de
-cada orden NUNCA se suben al repositorio** (están en `.gitignore`). En su
+Los cierres diarios (`cierre_AAAA-MM-DD.txt`) traen el detalle de cada orden:
+viven en el repositorio **privado** `seed-cafe-manager`, carpeta `cierres/`. El
+workflow los lee con el secreto `CIERRES_TOKEN` y los usa sin publicarlos.
+
+Para no exponer datos más sensibles, **los archivos `.xlsx` y los cierres `.txt`
+con el detalle de cada orden NUNCA se suben al repositorio** (están en `.gitignore`). En su
 lugar, el workflow los conserva entre ejecuciones usando el **caché de GitHub
 Actions**, que es privado del repositorio — así se mantiene el histórico
 necesario para las comparativas sin publicar transacciones individuales.

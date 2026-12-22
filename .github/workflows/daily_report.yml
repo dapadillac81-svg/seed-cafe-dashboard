@@ -1,11 +1,11 @@
 name: Reporte diario Seed Café
 
-# La extracción de RecoPOS vive en Render (bot Asistente), que sube data_txt/cierre_*.txt.
-# Este workflow solo regenera el dashboard cuando llega un cierre nuevo.
+# La extracción de RecoPOS vive en Render (bot Asistente), que sube los cierres al
+# repo PRIVADO seed-cafe-manager (cierres/cierre_*.txt) y avisa aquí con repository_dispatch.
+# Este repo es público: los cierres traen el detalle por orden y nunca se suben aquí.
 on:
-  push:
-    branches: [main]
-    paths: ["data_txt/**"]
+  repository_dispatch:
+    types: [cierre-nuevo]
   workflow_dispatch:
 
 permissions:
@@ -23,6 +23,21 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      # CIERRES_TOKEN: token de GitHub con solo lectura (Contents) de seed-cafe-manager
+      - name: Traer cierres del repo privado
+        uses: actions/checkout@v4
+        with:
+          repository: dapadillac81-svg/seed-cafe-manager
+          token: ${{ secrets.CIERRES_TOKEN }}
+          path: _privado
+          sparse-checkout: cierres
+          persist-credentials: false
+
+      - name: Preparar data_txt (no se publica)
+        run: |
+          mkdir -p data_txt
+          cp _privado/cierres/cierre_*.txt data_txt/
 
       # Los .xlsx históricos son sensibles y no se suben al repo público; viven en el caché privado
       - name: Restaurar histórico de datos (caché privado)
