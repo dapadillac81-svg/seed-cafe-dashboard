@@ -1,9 +1,9 @@
 {
-  "fecha_objetivo": "2026-12-22",
-  "dia_semana": "Martes",
-  "generado": "22-12-2026 00:22",
+  "fecha_objetivo": "2026-12-23",
+  "dia_semana": "Miércoles",
+  "generado": "23-12-2026 18:26",
   "dias_historial_mismo_dia": 27,
-  "dias_historial_total": 164,
+  "dias_historial_total": 165,
   "productos": [
     {
       "producto": "Total piezas sugeridas",
@@ -13,7 +13,7 @@
     {
       "producto": "Total piezas sugeridas",
       "categoria": "FRÍAS / FRAPPÉS / SMOOTHIES",
-      "cantidad_sugerida": 16
+      "cantidad_sugerida": 12
     },
     {
       "producto": "Total piezas sugeridas",
@@ -31,17 +31,22 @@
       "cantidad_sugerida": 4
     },
     {
+      "producto": "WRAP DE OMELETTE JAMON Y QUESO",
+      "categoria": "ALIMENTOS",
+      "cantidad_sugerida": 2
+    },
+    {
+      "producto": "ENSALADA",
+      "categoria": "ALIMENTOS",
+      "cantidad_sugerida": 2
+    },
+    {
       "producto": "MOLLETES",
       "categoria": "ALIMENTOS",
       "cantidad_sugerida": 2
     },
     {
       "producto": "CHAPATA CHILORIO",
-      "categoria": "ALIMENTOS",
-      "cantidad_sugerida": 1
-    },
-    {
-      "producto": "ENSALADA",
       "categoria": "ALIMENTOS",
       "cantidad_sugerida": 1
     },
@@ -56,11 +61,6 @@
       "cantidad_sugerida": 1
     },
     {
-      "producto": "WRAP DE OMELETTE JAMON Y QUESO",
-      "categoria": "ALIMENTOS",
-      "cantidad_sugerida": 1
-    },
-    {
       "producto": "WRAP DE OMELETTE Y CHILORIO",
       "categoria": "ALIMENTOS",
       "cantidad_sugerida": 1
@@ -68,10 +68,15 @@
     {
       "producto": "ROL DE CANELA",
       "categoria": "POSTRES",
+      "cantidad_sugerida": 4
+    },
+    {
+      "producto": "ROL DE CANELA CAJETA Y NUEZ",
+      "categoria": "POSTRES",
       "cantidad_sugerida": 3
     },
     {
-      "producto": "POLVORONES",
+      "producto": "ROL DE CANELA MANZANA",
       "categoria": "POSTRES",
       "cantidad_sugerida": 2
     },
@@ -81,9 +86,9 @@
       "cantidad_sugerida": 2
     },
     {
-      "producto": "ROL DE CANELA CAJETA Y NUEZ",
+      "producto": "POLVORONES",
       "categoria": "POSTRES",
-      "cantidad_sugerida": 2
+      "cantidad_sugerida": 1
     },
     {
       "producto": "NUTRI BARRA",
@@ -91,7 +96,7 @@
       "cantidad_sugerida": 1
     },
     {
-      "producto": "ROL DE CANELA MANZANA",
+      "producto": "ROL DE CANELA NUTELLA",
       "categoria": "POSTRES",
       "cantidad_sugerida": 1
     },
@@ -107,6 +112,11 @@
     },
     {
       "producto": "COCA COLA",
+      "categoria": "REFRESCOS",
+      "cantidad_sugerida": 1
+    },
+    {
+      "producto": "COCA ZERO",
       "categoria": "REFRESCOS",
       "cantidad_sugerida": 1
     }
