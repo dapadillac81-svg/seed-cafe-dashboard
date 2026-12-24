@@ -1,9 +1,9 @@
 {
-  "fecha_objetivo": "2026-12-23",
-  "dia_semana": "Miércoles",
-  "generado": "23-12-2026 18:26",
+  "fecha_objetivo": "2026-12-24",
+  "dia_semana": "Jueves",
+  "generado": "24-12-2026 10:36",
   "dias_historial_mismo_dia": 27,
-  "dias_historial_total": 165,
+  "dias_historial_total": 166,
   "productos": [
     {
       "producto": "Total piezas sugeridas",
@@ -13,25 +13,25 @@
     {
       "producto": "Total piezas sugeridas",
       "categoria": "FRÍAS / FRAPPÉS / SMOOTHIES",
-      "cantidad_sugerida": 12
+      "cantidad_sugerida": 17
     },
     {
       "producto": "Total piezas sugeridas",
       "categoria": "OTRAS BEBIDAS",
-      "cantidad_sugerida": 7
+      "cantidad_sugerida": 9
     },
     {
       "producto": "SANDWICH P",
       "categoria": "ALIMENTOS",
-      "cantidad_sugerida": 9
+      "cantidad_sugerida": 8
     },
     {
       "producto": "CHAPATA P",
       "categoria": "ALIMENTOS",
-      "cantidad_sugerida": 4
+      "cantidad_sugerida": 5
     },
     {
-      "producto": "WRAP DE OMELETTE JAMON Y QUESO",
+      "producto": "CHAPATA CHILORIO",
       "categoria": "ALIMENTOS",
       "cantidad_sugerida": 2
     },
@@ -46,17 +46,17 @@
       "cantidad_sugerida": 2
     },
     {
-      "producto": "CHAPATA CHILORIO",
-      "categoria": "ALIMENTOS",
-      "cantidad_sugerida": 1
-    },
-    {
       "producto": "SINCRONIZADAS DE CHILORIO",
       "categoria": "ALIMENTOS",
       "cantidad_sugerida": 1
     },
     {
       "producto": "SINCRONIZADAS DE JAMON",
+      "categoria": "ALIMENTOS",
+      "cantidad_sugerida": 1
+    },
+    {
+      "producto": "WRAP DE OMELETTE JAMON Y QUESO",
       "categoria": "ALIMENTOS",
       "cantidad_sugerida": 1
     },
@@ -76,19 +76,14 @@
       "cantidad_sugerida": 3
     },
     {
+      "producto": "POLVORONES",
+      "categoria": "POSTRES",
+      "cantidad_sugerida": 2
+    },
+    {
       "producto": "ROL DE CANELA MANZANA",
       "categoria": "POSTRES",
       "cantidad_sugerida": 2
-    },
-    {
-      "producto": "GALLETAS NEW YORK",
-      "categoria": "POSTRES",
-      "cantidad_sugerida": 2
-    },
-    {
-      "producto": "POLVORONES",
-      "categoria": "POSTRES",
-      "cantidad_sugerida": 1
     },
     {
       "producto": "NUTRI BARRA",
@@ -96,7 +91,12 @@
       "cantidad_sugerida": 1
     },
     {
-      "producto": "ROL DE CANELA NUTELLA",
+      "producto": "GALLETAS NEW YORK",
+      "categoria": "POSTRES",
+      "cantidad_sugerida": 1
+    },
+    {
+      "producto": "CHILLI PARADISE",
       "categoria": "POSTRES",
       "cantidad_sugerida": 1
     },
@@ -108,7 +108,7 @@
     {
       "producto": "AGUA",
       "categoria": "REFRESCOS",
-      "cantidad_sugerida": 2
+      "cantidad_sugerida": 1
     },
     {
       "producto": "COCA COLA",

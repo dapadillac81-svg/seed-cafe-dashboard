@@ -3,13 +3,13 @@
   "negocio": "Seed Café",
   "periodo": {
     "inicio": "2026-06-13",
-    "fin": "2026-12-22",
-    "dias_con_ventas": 165
+    "fin": "2026-12-23",
+    "dias_con_ventas": 166
   },
   "kpis_globales": {
-    "ventas_totales": 1561762.35,
-    "ticket_promedio_global": 163.24,
-    "total_ordenes": 9567,
+    "ventas_totales": 1568679.35,
+    "ticket_promedio_global": 163.39,
+    "total_ordenes": 9601,
     "mejor_dia": {
       "fecha": "2026-10-09",
       "dia_semana": "Friday",
@@ -30,10 +30,10 @@
     }
   },
   "tendencia_ticket_promedio": {
-    "slope_por_dia": -0.1888,
+    "slope_por_dia": 0.1729,
     "tendencia": "estable",
-    "ticket_inicio_periodo": 167.18,
-    "ticket_fin_periodo": 180.0,
+    "ticket_inicio_periodo": 156.83,
+    "ticket_fin_periodo": 203.44,
     "dias_analizados": 30
   },
   "ventas_por_dia_semana": [
@@ -53,10 +53,10 @@
     },
     {
       "dia_semana": "Wednesday",
-      "dias_registrados": 27,
-      "ventas_promedio": 10241.86,
-      "ordenes_promedio": 63.2,
-      "ticket_promedio": 165.86
+      "dias_registrados": 28,
+      "ventas_promedio": 10123.11,
+      "ordenes_promedio": 62.1,
+      "ticket_promedio": 167.2
     },
     {
       "dia_semana": "Thursday",
@@ -1565,23 +1565,32 @@
       "ticket_promedio": 180.0,
       "reembolsos_monto": 0.0,
       "reembolsos_count": 0
+    },
+    {
+      "fecha": "2026-12-23",
+      "dia_semana": "Wednesday",
+      "ventas_totales": 6917.0,
+      "num_ordenes": 34,
+      "ticket_promedio": 203.44,
+      "reembolsos_monto": 0.0,
+      "reembolsos_count": 0
     }
   ],
   "top_20_productos": [
     {
       "producto": "AMERICANO CALIENTE",
-      "unidades": 1037,
-      "ingreso": 61183.0
+      "unidades": 1041,
+      "ingreso": 61419.0
     },
     {
       "producto": "CAPUCCINO CALIENTE（02 LECHE DESLACTOSADA）",
-      "unidades": 781,
-      "ingreso": 60061.0
+      "unidades": 785,
+      "ingreso": 60377.0
     },
     {
       "producto": "ROL DE CANELA",
-      "unidades": 595,
-      "ingreso": 35240.0
+      "unidades": 604,
+      "ingreso": 35780.0
     },
     {
       "producto": "SANDWICH P/P/PANELA（MULTIGRANO）",
@@ -1590,13 +1599,13 @@
     },
     {
       "producto": "CHAPATA P/P/PANELA（PAVO）",
-      "unidades": 407,
-      "ingreso": 49150.0
+      "unidades": 411,
+      "ingreso": 49670.0
     },
     {
       "producto": "SANDWICH P/P/PANELA",
-      "unidades": 401,
-      "ingreso": 39699.0
+      "unidades": 403,
+      "ingreso": 39897.0
     },
     {
       "producto": "ROL DE CANELA CAJETA Y NUEZ",
@@ -1605,8 +1614,8 @@
     },
     {
       "producto": "ROL DE CANELA MANZANA",
-      "unidades": 328,
-      "ingreso": 22674.0
+      "unidades": 330,
+      "ingreso": 22814.0
     },
     {
       "producto": "CAPUCCINO CALIENTE（01 LECHE ENTERA）",
@@ -1615,8 +1624,8 @@
     },
     {
       "producto": "LATTE CALIENTE（02 LECHE DESLACTOSADA）",
-      "unidades": 302,
-      "ingreso": 23264.0
+      "unidades": 307,
+      "ingreso": 23659.0
     },
     {
       "producto": "OREJITAS",
@@ -1630,28 +1639,23 @@
     },
     {
       "producto": "CHAPATA P/P/PANELA",
-      "unidades": 275,
-      "ingreso": 34100.0
+      "unidades": 276,
+      "ingreso": 34230.0
     },
     {
       "producto": "BROWNIE",
-      "unidades": 260,
-      "ingreso": 11700.0
+      "unidades": 263,
+      "ingreso": 11835.0
     },
     {
       "producto": "WRAP DE OMELETTE JAMON Y QUESO",
-      "unidades": 250,
-      "ingreso": 35580.0
+      "unidades": 251,
+      "ingreso": 35730.0
     },
     {
       "producto": "AGUA",
-      "unidades": 248,
-      "ingreso": 4960.0
-    },
-    {
-      "producto": "POLVORONES",
-      "unidades": 231,
-      "ingreso": 9232.0
+      "unidades": 250,
+      "ingreso": 5000.0
     },
     {
       "producto": "CHAPATA CHILORIO",
@@ -1659,14 +1663,19 @@
       "ingreso": 35090.0
     },
     {
+      "producto": "POLVORONES",
+      "unidades": 231,
+      "ingreso": 9232.0
+    },
+    {
       "producto": "MOLLETES",
-      "unidades": 215,
-      "ingreso": 30710.0
+      "unidades": 218,
+      "ingreso": 31160.0
     },
     {
       "producto": "SINCRONIZADAS DE JAMON",
-      "unidades": 202,
-      "ingreso": 26780.0
+      "unidades": 203,
+      "ingreso": 26920.0
     }
   ],
   "top_productos_por_categoria": [
@@ -1675,23 +1684,23 @@
       "top_productos": [
         {
           "producto": "SANDWICH P/P/PANELA",
-          "unidades": 1319
+          "unidades": 1323
         },
         {
           "producto": "CHAPATA P/P/PANELA",
-          "unidades": 721
+          "unidades": 726
         },
         {
           "producto": "MOLLETES",
-          "unidades": 299
+          "unidades": 302
         },
         {
           "producto": "WRAP DE OMELETTE JAMON Y QUESO",
-          "unidades": 250
+          "unidades": 251
         },
         {
           "producto": "ENSALADA",
-          "unidades": 234
+          "unidades": 236
         },
         {
           "producto": "CHAPATA CHILORIO",
@@ -1699,11 +1708,11 @@
         },
         {
           "producto": "SINCRONIZADAS DE JAMON",
-          "unidades": 203
+          "unidades": 204
         },
         {
           "producto": "SINCRONIZADAS DE CHILORIO",
-          "unidades": 131
+          "unidades": 133
         },
         {
           "producto": "WRAP DE OMELETTE Y CHILORIO",
@@ -1720,23 +1729,23 @@
       "top_productos": [
         {
           "producto": "CAPUCCINO CALIENTE",
-          "unidades": 1802
+          "unidades": 1808
         },
         {
           "producto": "AMERICANO CALIENTE",
-          "unidades": 1296
+          "unidades": 1300
         },
         {
           "producto": "LATTE CALIENTE",
-          "unidades": 647
+          "unidades": 654
         },
         {
           "producto": "FLAT WHITE CALIENTE",
-          "unidades": 589
+          "unidades": 590
         },
         {
           "producto": "MOKA CAPUCCINO CALIENTE",
-          "unidades": 290
+          "unidades": 292
         },
         {
           "producto": "MOKA BLANCO CAPUCCINO CALIENTE",
@@ -1765,11 +1774,11 @@
       "top_productos": [
         {
           "producto": "CHAI VAINILLA S/A CALIENTE",
-          "unidades": 223
+          "unidades": 224
         },
         {
           "producto": "CHAI VAINILLA CALIENTE",
-          "unidades": 195
+          "unidades": 197
         },
         {
           "producto": "CHOCOLATE CALIENTE",
@@ -1785,7 +1794,7 @@
         },
         {
           "producto": "CHOCOLATE TRADICIONAL CALIENTE",
-          "unidades": 107
+          "unidades": 109
         },
         {
           "producto": "MAZAPAN CALIENTE",
@@ -1797,7 +1806,7 @@
         },
         {
           "producto": "TÉ MANZANILLA CALIENTE",
-          "unidades": 48
+          "unidades": 49
         },
         {
           "producto": "TISANA",
@@ -1810,15 +1819,15 @@
       "top_productos": [
         {
           "producto": "CAPUCCINO FRAPPE",
-          "unidades": 169
+          "unidades": 170
         },
         {
           "producto": "MOKA CAPUCCINO FRAPPE",
-          "unidades": 97
+          "unidades": 98
         },
         {
           "producto": "MOKA BLANCO CAPUCCINO FRAPPE",
-          "unidades": 44
+          "unidades": 45
         },
         {
           "producto": "CARAMEL CAPUCCINO FRAPPE",
@@ -1896,7 +1905,7 @@
         },
         {
           "producto": "COFFE TONIC",
-          "unidades": 231
+          "unidades": 233
         },
         {
           "producto": "LATTE FRIO",
@@ -1937,7 +1946,7 @@
       "top_productos": [
         {
           "producto": "MATCHA FRIO",
-          "unidades": 174
+          "unidades": 175
         },
         {
           "producto": "AGUA FRIA1",
@@ -1965,7 +1974,7 @@
         },
         {
           "producto": "TARO FRIO",
-          "unidades": 48
+          "unidades": 49
         },
         {
           "producto": "CHAI ORIGINAL FRIO",
@@ -1982,7 +1991,7 @@
       "top_productos": [
         {
           "producto": "ROL DE CANELA",
-          "unidades": 599
+          "unidades": 608
         },
         {
           "producto": "ROL DE CANELA CAJETA Y NUEZ",
@@ -1990,7 +1999,7 @@
         },
         {
           "producto": "ROL DE CANELA MANZANA",
-          "unidades": 329
+          "unidades": 331
         },
         {
           "producto": "POLVORONES",
@@ -2002,7 +2011,7 @@
         },
         {
           "producto": "NUTRI BARRA",
-          "unidades": 172
+          "unidades": 174
         },
         {
           "producto": "TRENZAS DE MAPLE Y NUEZ",
@@ -2027,7 +2036,7 @@
       "top_productos": [
         {
           "producto": "AGUA",
-          "unidades": 252
+          "unidades": 254
         },
         {
           "producto": "COCA ZERO",
@@ -2039,7 +2048,7 @@
         },
         {
           "producto": "COCA COLA LIGHT",
-          "unidades": 37
+          "unidades": 38
         },
         {
           "producto": "GINGER ALE",
@@ -2056,7 +2065,7 @@
         },
         {
           "producto": "BROWNIE",
-          "unidades": 260
+          "unidades": 263
         },
         {
           "producto": "MANZANA ENCHILADA",
@@ -2072,7 +2081,7 @@
         },
         {
           "producto": "AGUA MINERAL",
-          "unidades": 67
+          "unidades": 68
         },
         {
           "producto": "PUMPKIN SPICE (CALABAZA) CALIENTE",
@@ -2176,35 +2185,35 @@
     }
   ],
   "uso_de_leches": {
-    "total_bebidas_registradas": 6934,
+    "total_bebidas_registradas": 6964,
     "nota": "Solo desde jun-12 (inicio de cierres individuales vía API)",
     "desglose": {
       "Deslactosada": {
-        "unidades": 3707,
+        "unidades": 3727,
         "pct": 53.5
       },
       "Entera": {
-        "unidades": 1268,
+        "unidades": 1273,
         "pct": 18.3
       },
       "Light": {
-        "unidades": 885,
+        "unidades": 888,
         "pct": 12.8
       },
       "Almendra": {
         "unidades": 407,
-        "pct": 5.9
+        "pct": 5.8
       },
       "Avena": {
         "unidades": 302,
-        "pct": 4.4
+        "pct": 4.3
       },
       "Coco": {
         "unidades": 220,
         "pct": 3.2
       },
       "Soya": {
-        "unidades": 111,
+        "unidades": 113,
         "pct": 1.6
       },
       "Otra": {
