@@ -1,15 +1,15 @@
 {
-  "generado": "2026-12-24",
+  "generado": "2026-12-26",
   "negocio": "Seed Café",
   "periodo": {
     "inicio": "2026-06-13",
-    "fin": "2026-12-23",
-    "dias_con_ventas": 166
+    "fin": "2026-12-24",
+    "dias_con_ventas": 167
   },
   "kpis_globales": {
-    "ventas_totales": 1568679.35,
-    "ticket_promedio_global": 163.39,
-    "total_ordenes": 9601,
+    "ventas_totales": 1570261.35,
+    "ticket_promedio_global": 163.36,
+    "total_ordenes": 9612,
     "mejor_dia": {
       "fecha": "2026-10-09",
       "dia_semana": "Friday",
@@ -20,20 +20,20 @@
       "reembolsos_count": 0
     },
     "peor_dia": {
-      "fecha": "2026-09-08",
-      "dia_semana": "Tuesday",
-      "ventas_totales": 2057.0,
-      "num_ordenes": 15,
-      "ticket_promedio": 137.13,
+      "fecha": "2026-12-24",
+      "dia_semana": "Thursday",
+      "ventas_totales": 1582.0,
+      "num_ordenes": 11,
+      "ticket_promedio": 143.82,
       "reembolsos_monto": 0.0,
       "reembolsos_count": 0
     }
   },
   "tendencia_ticket_promedio": {
-    "slope_por_dia": 0.1729,
+    "slope_por_dia": 0.0625,
     "tendencia": "estable",
-    "ticket_inicio_periodo": 156.83,
-    "ticket_fin_periodo": 203.44,
+    "ticket_inicio_periodo": 168.02,
+    "ticket_fin_periodo": 143.82,
     "dias_analizados": 30
   },
   "ventas_por_dia_semana": [
@@ -60,10 +60,10 @@
     },
     {
       "dia_semana": "Thursday",
-      "dias_registrados": 27,
-      "ventas_promedio": 10401.99,
-      "ordenes_promedio": 64.0,
-      "ticket_promedio": 161.75
+      "dias_registrados": 28,
+      "ventas_promedio": 10086.99,
+      "ordenes_promedio": 62.1,
+      "ticket_promedio": 161.11
     },
     {
       "dia_semana": "Friday",
@@ -1574,18 +1574,27 @@
       "ticket_promedio": 203.44,
       "reembolsos_monto": 0.0,
       "reembolsos_count": 0
+    },
+    {
+      "fecha": "2026-12-24",
+      "dia_semana": "Thursday",
+      "ventas_totales": 1582.0,
+      "num_ordenes": 11,
+      "ticket_promedio": 143.82,
+      "reembolsos_monto": 0.0,
+      "reembolsos_count": 0
     }
   ],
   "top_20_productos": [
     {
       "producto": "AMERICANO CALIENTE",
-      "unidades": 1041,
-      "ingreso": 61419.0
+      "unidades": 1044,
+      "ingreso": 61596.0
     },
     {
       "producto": "CAPUCCINO CALIENTE（02 LECHE DESLACTOSADA）",
-      "unidades": 785,
-      "ingreso": 60377.0
+      "unidades": 787,
+      "ingreso": 60535.0
     },
     {
       "producto": "ROL DE CANELA",
@@ -1629,8 +1638,13 @@
     },
     {
       "producto": "OREJITAS",
-      "unidades": 282,
-      "ingreso": 11272.0
+      "unidades": 283,
+      "ingreso": 11312.0
+    },
+    {
+      "producto": "CHAPATA P/P/PANELA",
+      "unidades": 277,
+      "ingreso": 34360.0
     },
     {
       "producto": "FLAT WHITE CALIENTE（02 LECHE DESLACTOSADA）",
@@ -1638,19 +1652,14 @@
       "ingreso": 21150.0
     },
     {
-      "producto": "CHAPATA P/P/PANELA",
-      "unidades": 276,
-      "ingreso": 34230.0
-    },
-    {
       "producto": "BROWNIE",
-      "unidades": 263,
-      "ingreso": 11835.0
+      "unidades": 265,
+      "ingreso": 11925.0
     },
     {
       "producto": "WRAP DE OMELETTE JAMON Y QUESO",
-      "unidades": 251,
-      "ingreso": 35730.0
+      "unidades": 253,
+      "ingreso": 36030.0
     },
     {
       "producto": "AGUA",
@@ -1658,14 +1667,14 @@
       "ingreso": 5000.0
     },
     {
-      "producto": "CHAPATA CHILORIO",
-      "unidades": 231,
-      "ingreso": 35090.0
-    },
-    {
       "producto": "POLVORONES",
       "unidades": 231,
       "ingreso": 9232.0
+    },
+    {
+      "producto": "CHAPATA CHILORIO",
+      "unidades": 231,
+      "ingreso": 35090.0
     },
     {
       "producto": "MOLLETES",
@@ -1688,7 +1697,7 @@
         },
         {
           "producto": "CHAPATA P/P/PANELA",
-          "unidades": 726
+          "unidades": 728
         },
         {
           "producto": "MOLLETES",
@@ -1696,7 +1705,7 @@
         },
         {
           "producto": "WRAP DE OMELETTE JAMON Y QUESO",
-          "unidades": 251
+          "unidades": 253
         },
         {
           "producto": "ENSALADA",
@@ -1729,15 +1738,15 @@
       "top_productos": [
         {
           "producto": "CAPUCCINO CALIENTE",
-          "unidades": 1808
+          "unidades": 1812
         },
         {
           "producto": "AMERICANO CALIENTE",
-          "unidades": 1300
+          "unidades": 1303
         },
         {
           "producto": "LATTE CALIENTE",
-          "unidades": 654
+          "unidades": 655
         },
         {
           "producto": "FLAT WHITE CALIENTE",
@@ -1753,7 +1762,7 @@
         },
         {
           "producto": "CAPUCCINO CALIENTE CARAMEL",
-          "unidades": 119
+          "unidades": 120
         },
         {
           "producto": "CAPUCCINO CALIENTE VAINILLA",
@@ -1786,7 +1795,7 @@
         },
         {
           "producto": "CHAI ORIGINAL CALIENTE",
-          "unidades": 132
+          "unidades": 133
         },
         {
           "producto": "MATCHA CALIENTE",
@@ -2061,11 +2070,11 @@
       "top_productos": [
         {
           "producto": "OREJITAS",
-          "unidades": 282
+          "unidades": 283
         },
         {
           "producto": "BROWNIE",
-          "unidades": 263
+          "unidades": 265
         },
         {
           "producto": "MANZANA ENCHILADA",
@@ -2185,19 +2194,19 @@
     }
   ],
   "uso_de_leches": {
-    "total_bebidas_registradas": 6964,
+    "total_bebidas_registradas": 6972,
     "nota": "Solo desde jun-12 (inicio de cierres individuales vía API)",
     "desglose": {
       "Deslactosada": {
-        "unidades": 3727,
+        "unidades": 3731,
         "pct": 53.5
       },
       "Entera": {
-        "unidades": 1273,
+        "unidades": 1274,
         "pct": 18.3
       },
       "Light": {
-        "unidades": 888,
+        "unidades": 890,
         "pct": 12.8
       },
       "Almendra": {
@@ -2209,7 +2218,7 @@
         "pct": 4.3
       },
       "Coco": {
-        "unidades": 220,
+        "unidades": 221,
         "pct": 3.2
       },
       "Soya": {

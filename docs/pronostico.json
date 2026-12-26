@@ -1,29 +1,29 @@
 {
-  "fecha_objetivo": "2026-12-24",
-  "dia_semana": "Jueves",
-  "generado": "24-12-2026 10:36",
+  "fecha_objetivo": "2026-12-25",
+  "dia_semana": "Viernes",
+  "generado": "26-12-2026 08:10",
   "dias_historial_mismo_dia": 27,
-  "dias_historial_total": 166,
+  "dias_historial_total": 167,
   "productos": [
     {
       "producto": "Total piezas sugeridas",
       "categoria": "BEBIDAS CALIENTES",
-      "cantidad_sugerida": 43
+      "cantidad_sugerida": 46
     },
     {
       "producto": "Total piezas sugeridas",
       "categoria": "FRÍAS / FRAPPÉS / SMOOTHIES",
-      "cantidad_sugerida": 17
+      "cantidad_sugerida": 16
     },
     {
       "producto": "Total piezas sugeridas",
       "categoria": "OTRAS BEBIDAS",
-      "cantidad_sugerida": 9
+      "cantidad_sugerida": 7
     },
     {
       "producto": "SANDWICH P",
       "categoria": "ALIMENTOS",
-      "cantidad_sugerida": 8
+      "cantidad_sugerida": 9
     },
     {
       "producto": "CHAPATA P",
@@ -46,17 +46,17 @@
       "cantidad_sugerida": 2
     },
     {
-      "producto": "SINCRONIZADAS DE CHILORIO",
-      "categoria": "ALIMENTOS",
-      "cantidad_sugerida": 1
-    },
-    {
       "producto": "SINCRONIZADAS DE JAMON",
       "categoria": "ALIMENTOS",
-      "cantidad_sugerida": 1
+      "cantidad_sugerida": 2
     },
     {
       "producto": "WRAP DE OMELETTE JAMON Y QUESO",
+      "categoria": "ALIMENTOS",
+      "cantidad_sugerida": 2
+    },
+    {
+      "producto": "SINCRONIZADAS DE CHILORIO",
       "categoria": "ALIMENTOS",
       "cantidad_sugerida": 1
     },
@@ -68,25 +68,20 @@
     {
       "producto": "ROL DE CANELA",
       "categoria": "POSTRES",
-      "cantidad_sugerida": 4
-    },
-    {
-      "producto": "ROL DE CANELA CAJETA Y NUEZ",
-      "categoria": "POSTRES",
-      "cantidad_sugerida": 3
-    },
-    {
-      "producto": "POLVORONES",
-      "categoria": "POSTRES",
-      "cantidad_sugerida": 2
+      "cantidad_sugerida": 5
     },
     {
       "producto": "ROL DE CANELA MANZANA",
       "categoria": "POSTRES",
+      "cantidad_sugerida": 3
+    },
+    {
+      "producto": "ROL DE CANELA CAJETA Y NUEZ",
+      "categoria": "POSTRES",
       "cantidad_sugerida": 2
     },
     {
-      "producto": "NUTRI BARRA",
+      "producto": "CHILLI PARADISE",
       "categoria": "POSTRES",
       "cantidad_sugerida": 1
     },
@@ -96,7 +91,17 @@
       "cantidad_sugerida": 1
     },
     {
-      "producto": "CHILLI PARADISE",
+      "producto": "POLVORONES",
+      "categoria": "POSTRES",
+      "cantidad_sugerida": 1
+    },
+    {
+      "producto": "NUTRI BARRA",
+      "categoria": "POSTRES",
+      "cantidad_sugerida": 1
+    },
+    {
+      "producto": "ROL DE CANELA NUTELLA",
       "categoria": "POSTRES",
       "cantidad_sugerida": 1
     },
@@ -108,7 +113,7 @@
     {
       "producto": "AGUA",
       "categoria": "REFRESCOS",
-      "cantidad_sugerida": 1
+      "cantidad_sugerida": 2
     },
     {
       "producto": "COCA COLA",
